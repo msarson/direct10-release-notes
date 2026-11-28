@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Direct10 EOY Updates 2026 Release Notes</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="wrap with-sidebar">
+    <header class="site">
+      <a class="brand" href="../index.html">Direct<span>10</span> Release Notes</a>
+      <nav><a href="../index.html">All releases</a></nav>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <h3>Releases</h3>
+        <ul>
+          <li><a href="eoy-2026.html" class="current">EOY updates 2026</a></li>
+          <li><a href="2026.4.004.html">2026.4.004</a></li>
+          <li><a href="2026.4.003.html">2026.4.003</a></li>
+          <li><a href="2026.4.002.html">2026.4.002</a></li>
+          <li><a href="2026.4.001.html">2026.4.001</a></li>
+          <li><a href="2026.3.006.html">2026.3.006</a></li>
+          <li><a href="2026.3.005.html">2026.3.005</a></li>
+          <li><a href="2026.3.004.html">2026.3.004</a></li>
+          <li><a href="before-2026.3.004.html">Before 2026.3.004</a></li>
+        </ul>
+      </aside>
+
+      <div class="main-content">
+
+    <div class="version-panel">
+      <div class="version-name">Direct10 EOY Updates 2026</div>
+      <div class="version-status"><span class="version-date">Unreleased &ndash; in testing</span></div>
+    </div>
+
+    <div class="summary-pills">
+      <span class="pill fixed">12 Fixed</span>
+      <span class="pill improved">10 Improved</span>
+    </div>
+
+    <div class="highlights">
+      <h2>What you should know about the 2026 year-end updates</h2>
+      <p>These updates prepare Payroll, Accounts Payable and Commissions Manager for 2026 year-end. W-2s now report qualified overtime (Box 12 Code TT) the way the IRS requires and print on the 2026 Form W-2. Forms 1099-NEC and 1099-MISC print on the new 2026 forms, and the minimum payment that needs a 1099 rises to $2,000 for 2026 and $2,100 for 2027. Forms for 2025 and earlier years still print exactly as before, so reprints and corrections are unaffected.</p>
+      <p>Direct10 continues to export W-2 information as a file for your accountant or filing service, who files your W-2s with the Social Security Administration.</p>
+    </div>
+
+    <nav class="section-nav">
+      <a href="#payroll">Payroll</a>
+      <a href="#accounts-payable">Accounts Payable</a>
+      <a href="#commissions-manager">Commissions Manager</a>
+    </nav>
+
+    <h2 class="all-changes-heading">All changes in the 2026 year-end updates</h2>
+
+    <section class="group" id="payroll">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9.5 9.2c0-1.1 1.1-2 2.5-2s2.5.9 2.5 2-1.1 1.7-2.5 2-2.5.9-2.5 2 1.1 2 2.5 2 2.5-.9 2.5-2"/><path d="M12 6v1.2M12 16.8V18"/></svg>
+        Payroll
+      </h2>
+      <ul class="items">
+        <li>
+          <p class="headline">W-2 Code TT left out overtime from hours over the weekly overtime basis <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone with employees who work overtime and receive a 2026 W-2.</p>
+          <p class="detail">The qualified overtime amount in Box 12 Code TT only counted overtime entered as overtime hours. When regular hours went over the weekly overtime basis, the premium on those extra hours was left out, so Code TT could be too low or zero. Code TT now includes the premium on all standard overtime. The amount is recalculated each time you run W-2s; any amount you have changed by hand on the <strong>Review Code TT</strong> screen is kept.</p>
+        </li>
+        <li>
+          <p class="headline">W-2 Code TT counts only the half-time premium on double time <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone paying overtime at more than time-and-a-half.</p>
+          <p class="detail">The IRS treats only the &ldquo;half&rdquo; in time-and-a-half as qualified overtime. Where overtime was paid at a higher rate, such as double time, Code TT counted the whole premium. It now counts no more than half the regular rate for each overtime hour.</p>
+        </li>
+        <li>
+          <p class="headline">W-2 Code TT follows the year the overtime was paid <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone whose pay periods cross the year end.</p>
+          <p class="detail">Overtime for a pay period ending in one year but paid in the next was counted in the year the period ended, while the wages were reported in the year they were paid. Code TT now uses the check date, so it lands on the same W-2 as the wages.</p>
+        </li>
+        <li>
+          <p class="headline">Code TT only on 2026 and later W-2s <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone reprinting a 2025 or earlier W-2.</p>
+          <p class="detail">Code TT begins with the 2026 W-2. Reprinting an earlier year no longer shows the <strong>Review Code TT</strong> screen or prints a Code TT amount.</p>
+        </li>
+        <li>
+          <p class="headline">Overtime Types always available <span class="tag improved">Improved</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone setting up overtime types for 2027.</p>
+          <p class="detail"><strong>File &gt; Overtime Types</strong> is now always on the menu, so you can set up your overtime types before your first payroll for a pay period ending in 2027.</p>
+        </li>
+        <li>
+          <p class="headline">W-2s print on the 2026 Form W-2 <span class="tag improved">Improved</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone printing W-2s on laser forms.</p>
+          <p class="detail">The 2026 Form W-2 moves Box 13 up and splits Box 14 into 14a and 14b. The Box 13 checkmarks and your Box 14 items now print in the new positions, with Box 14 items in Box 14a. Box 14b is left blank.</p>
+        </li>
+        <li>
+          <p class="headline">W-2 Box 12 codes printed in the wrong boxes <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone printing W-2s on laser forms with more than one Box 12 code.</p>
+          <p class="detail">After the first code, Box 12 entries printed one box lower than intended, so Code TT appeared in Box 12b and your other codes in 12c and 12d. The amounts were always correct; they now print in order.</p>
+        </li>
+        <li>
+          <p class="headline">Running W-2s a second time printed the earlier forms again <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone who prints laser W-2s more than once without closing Payroll.</p>
+          <p class="detail">If you printed W-2s again, for example after changing the year or the payroll account, the earlier run's W-2s and totals page printed as well. Each run now prints only its own forms.</p>
+        </li>
+        <li>
+          <p class="headline">W-2 totals page no longer includes Code TT <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone who uses the W-2 totals page.</p>
+          <p class="detail">Code TT is not totalled on Form W-3, so it no longer appears on the totals page.</p>
+        </li>
+        <li>
+          <p class="headline">W-2 export file: values now match their column headings <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone who sends the W-2 export file to an accountant or filing service.</p>
+          <p class="detail">In the W-2 export file, the values from Statutory Employee onward appeared under the wrong headings, the Retirement Plan mark appeared under Third-Party Sick Pay, and the local wages and tax columns held the locality name. All columns now hold the right values. The file also has a new Box 14b column, and is named after the W-2 year rather than the year it was created.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="group" id="accounts-payable">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="12" height="16" rx="2"/><path d="M6 9h6M6 13h4"/><path d="M15 12h6m0 0-3-3m3 3-3 3"/></svg>
+        Accounts Payable
+      </h2>
+      <ul class="items">
+        <li>
+          <p class="headline">1099 minimum rises to $2,000 for 2026 and $2,100 for 2027 <span class="tag improved">Improved</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone printing Forms 1099.</p>
+          <p class="detail"><strong>Minimum Earnings</strong> on the 1099 screen now fills in the legal minimum for the year you choose: $600 for 2025 and earlier, $2,000 for 2026 and $2,100 for 2027. If you change it, a message tells you whether forms will be printed for vendors who don't need one, or vendors who need one will be left out.</p>
+        </li>
+        <li>
+          <p class="headline">Separate 1099 minimums for royalties, attorney fees and other boxes <span class="tag improved">Improved</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone with vendors in a 1099-MISC box other than rents or other income.</p>
+          <p class="detail">Some 1099 boxes have their own minimum. Royalties and substitute payments are reported from $10, gross proceeds paid to an attorney from $600, and fishing boat proceeds and excess golden parachute payments at any amount. These now apply automatically, based on the box set on each vendor.</p>
+        </li>
+        <li>
+          <p class="headline">1099-NECs print on the 2026 form, two per page <span class="tag improved">Improved</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone printing 1099-NECs on laser forms.</p>
+          <p class="detail">The 2026 Form 1099-NEC is taller and comes two per page instead of three. Direct10 prints 2026 and later 1099-NECs on the new layout; 2025 and earlier still print three per page.</p>
+        </li>
+        <li>
+          <p class="headline">1099-MISCs print on the 2026 form <span class="tag improved">Improved</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone printing 1099-MISCs on laser forms.</p>
+          <p class="detail">Several boxes moved on the 2026 Form 1099-MISC. Amounts now print in the right boxes on the 2026 form; 2025 and earlier still print on the old layout.</p>
+        </li>
+        <li>
+          <p class="headline">Excess golden parachute payments reported on the 1099-NEC <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone with a vendor set to box 13, excess golden parachute payments.</p>
+          <p class="detail">These payments belong in Box 3 of Form 1099-NEC, but were printed on the 1099-MISC. They now appear on the 1099-NEC list and print in Box 3, and the 1099-NEC export file has a column for them.</p>
+        </li>
+        <li>
+          <p class="headline">Payer and recipient addresses in separate boxes <span class="tag improved">Improved</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone printing 2026 Forms 1099.</p>
+          <p class="detail">The 2026 forms give the street address, city, state and ZIP code their own boxes. On the 1099 screen, the City, State, Zip line is now three entries, <strong>City</strong>, <strong>State</strong> and <strong>ZIP</strong>; your second address line prints in the <strong>Room or suite no.</strong> box. Vendor addresses fill the boxes automatically.</p>
+        </li>
+        <li>
+          <p class="headline">1099 export files named after the 1099 year <span class="tag improved">Improved</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone who uses the 1099 export files.</p>
+          <p class="detail">The 1099-NEC and 1099-MISC export files are now named after the year of the forms, for example AP1099NEC-2026.CSV, rather than the year they were created.</p>
+        </li>
+        <li>
+          <p class="headline">1099-MISC account number printed outside its box <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone printing 1099-MISCs on laser forms.</p>
+          <p class="detail">The vendor number printed in the shaded area above the Account number box. On the 2026 form it prints in the Account number box.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="group" id="commissions-manager">
+      <h2>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 15 15 9"/><circle cx="9.5" cy="9.5" r="1.3"/><circle cx="14.5" cy="14.5" r="1.3"/></svg>
+        Commissions Manager
+      </h2>
+      <ul class="items">
+        <li>
+          <p class="headline">1099 minimum rises to $2,000 for 2026 and $2,100 for 2027 <span class="tag improved">Improved</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone printing agent 1099s.</p>
+          <p class="detail">As in Accounts Payable, <strong>Minimum Earnings</strong> now fills in the legal minimum for the year you choose, and a message warns you if you change it.</p>
+        </li>
+        <li>
+          <p class="headline">Agent 1099-NECs print on the 2026 form <span class="tag improved">Improved</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone printing agent 1099-NECs on laser forms.</p>
+          <p class="detail">2026 and later agent 1099-NECs print two per page on the new form, with the payer's and agent's street address, city, state and ZIP code in their own boxes. Enter your city, state and ZIP code in the new entries on the 1099 screen. 2025 and earlier print as before.</p>
+        </li>
+        <li>
+          <p class="headline">Print Test form printed nothing <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone lining up agent 1099 forms in the printer.</p>
+          <p class="detail">The <strong>Print Test</strong> button on the agent 1099 screen did not produce a test page. It now prints a full test page for checking alignment.</p>
+        </li>
+        <li>
+          <p class="headline">Test forms printed with the real 1099s <span class="tag fixed">Fixed</span></p>
+          <p class="applies-to"><strong>Applies to:</strong> anyone who prints a test form and then the real agent 1099s.</p>
+          <p class="detail">After printing a test form, the next run of real 1099s could include the test page. Each print now contains only its own forms.</p>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="site">
+      Direct Systems, Inc. &mdash; questions about a release? Contact your support representative.
+    </footer>
+
+      </div>
+    </div>
+  </div>
+</body>
+</html>
